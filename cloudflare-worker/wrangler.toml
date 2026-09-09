@@ -1,0 +1,7 @@
+name = "tokenearly-webhook-to-discord"
+main = "worker.js"
+compatibility_date = "2024-09-01"
+
+# Set secrets with:
+#   npx wrangler secret put TOKENEARLY_WEBHOOK_TOKEN
+#   npx wrangler secret put DISCORD_WEBHOOK_URL

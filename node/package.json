@@ -1,0 +1,18 @@
+{
+  "name": "tokenearly-webhook-receiver",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Express receiver for Tokenearly webhook alerts that forwards to Discord, Slack, Feishu and DingTalk",
+  "type": "module",
+  "main": "receiver.js",
+  "scripts": {
+    "start": "node receiver.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "MIT"
+}
