@@ -1,18 +1,19 @@
 {
-  "name": "tokenearly-webhook-receiver",
-  "version": "0.1.0",
+  "name": "tokenearly-stream-forwarder",
+  "version": "0.2.0",
   "private": true,
-  "description": "Express receiver for Tokenearly webhook alerts that forwards to Discord, Slack, Feishu and DingTalk",
+  "description": "Read the Tokenearly real-time stream (wss://api.tokenearly.com/v1/stream) and forward alerts to Discord, Slack, Feishu and DingTalk",
   "type": "module",
-  "main": "receiver.js",
+  "main": "stream-forward.js",
   "scripts": {
-    "start": "node receiver.js"
+    "start": "node stream-forward.js",
+    "check": "node --check stream-forward.js && node --check destinations.js"
   },
   "engines": {
     "node": ">=18"
   },
   "dependencies": {
-    "express": "^4.19.2"
+    "ws": "^8.18.0"
   },
   "license": "MIT"
 }

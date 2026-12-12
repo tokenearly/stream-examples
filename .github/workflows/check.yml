@@ -1,0 +1,36 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  python:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r python/requirements.txt
+      - run: python -m py_compile python/*.py
+      - name: Missing API key is reported, not ignored
+        working-directory: python
+        run: |
+          if python stream_forward.py; then echo "expected a non-zero exit"; exit 1; fi
+
+  node:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm install
+        working-directory: node
+      - run: npm run check
+        working-directory: node
+      - name: Missing API key is reported, not ignored
+        working-directory: node
+        run: |
+          if node stream-forward.js; then echo "expected a non-zero exit"; exit 1; fi
