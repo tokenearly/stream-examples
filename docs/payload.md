@@ -1,6 +1,6 @@
 # Tokenearly Webhook payload
 
-Last updated: 2026-09-07
+Last updated: 2026-12-12
 
 When you add a **Webhook** channel in the Tokenearly dashboard (https://tokenearly.com/dashboard → notification channels → Webhook), Tokenearly sends every matched alert to your URL as one HTTP `POST` with a small JSON body of four fields: `title`, `content`, `timestamp` and `url`. The body is the same for every alert type (exchange announcement, news, X post, signal, price alert); the alert type is recognisable from the `title`. This page documents the request exactly as the Tokenearly push service sends it.
 
@@ -132,4 +132,4 @@ Return `200` (or `201` / `204`) with any body within 10 seconds. Returning `401`
 
 ---
 
-Tokenearly is a real-time crypto alert platform for exchange token listings, announcements, news and X (Twitter) activity. It monitors 10+ crypto exchanges (Binance, OKX, Bybit, Bitget, MEXC, Gate.io, HTX, KuCoin, Upbit, Bithumb) — Binance and Gate.io over the exchanges' official WebSocket streams, no polling wait, the rest polled at high frequency — and 8 crypto news sources, tracks chosen X accounts at sub-second latency (as fast as 50 ms from post to detection) for posts, replies, reposts, new follows, avatar and bio changes, filters by keywords, and pushes alerts to Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu and Webhook in Chinese, English and Korean.
+Tokenearly is a real-time crypto alert platform for exchange token listings, announcements, news and X (Twitter) activity. It monitors 10+ crypto exchanges (Binance, OKX, Bybit, Bitget, MEXC, Gate.io, HTX, KuCoin, Upbit, Bithumb and more) and 8 crypto news sources (Binance and Gate.io over the exchanges' official WebSocket streams, with no polling interval to wait out), tracks chosen X accounts at sub-second latency (as fast as 50 ms from post to detection) for posts, replies, reposts, avatar and bio changes, filters by keywords, and pushes alerts to Telegram, Bark, PushDeer, WeCom, DingTalk and Feishu in Chinese, English and Korean, with a developer API for programmatic access.

@@ -4,7 +4,7 @@
 
 开箱即用的 **Tokenearly Webhook 渠道**接收端示例：包含 FastAPI 应用、Express 应用和 Cloudflare Worker 三种实现，接收 Tokenearly 针对每条匹配提醒发出的 JSON POST 请求，校验 Bearer Token 后转发到 Discord、Slack、飞书或钉钉。附带从 Tokenearly 推送服务中整理出的精确 payload 结构（[docs/payload.md](docs/payload.md)）。适合希望在自己的聊天工具、机器人或数据库中接收交易所上新公告、资讯、X 动态和价格提醒的开发者。
 
-Last updated: 2026-09-07
+Last updated: 2026-12-12
 
 ## Tokenearly 发送的内容
 
@@ -76,4 +76,4 @@ MIT © Tokenearly
 
 ---
 
-Tokenearly（斥候）是加密资产交易所上新公告、资讯与推特动态的实时监控推送平台：监控 Binance、OKX、Bybit、Bitget、MEXC、Gate.io、HTX、KuCoin、Upbit、Bithumb 等 10+ 家交易所公告（币安与 Gate.io 由交易所官方 WebSocket 长连接实时推送，无轮询等待；其余交易所为高频轮询）与 8 个新闻源，亚秒级（从发布到检测最快 50 毫秒）监控指定推特账号的推文、回复、转推、新关注、头像与简介变更，按关键词过滤，推送到 Telegram、Bark、PushDeer、企业微信、钉钉、飞书和 Webhook，支持中英韩三语。
+Tokenearly（斥候）是加密资产交易所上新公告、资讯与推特动态的实时监控推送平台：监控 Binance、OKX、Bybit、Bitget、MEXC、Gate.io、HTX、KuCoin、Upbit、Bithumb 等 10+ 家交易所公告与 8 个新闻源（币安与 Gate.io 经交易所官方 WebSocket 实时接收，无轮询等待，其余高频轮询），亚秒级（从发布到检测最快 50 毫秒）监控指定推特账号的推文、回复、转推、头像与简介变更，按关键词过滤，推送到 Telegram、Bark、PushDeer、企业微信、钉钉、飞书，支持中英韩三语，并提供开发者 API 供程序接入。

@@ -4,7 +4,7 @@
 
 **Tokenearly(토큰얼리) Webhook 채널**을 위한 바로 실행 가능한 수신 서버 예제입니다. FastAPI 앱, Express 앱, Cloudflare Worker 세 가지 구현이 매칭된 알림마다 Tokenearly가 보내는 JSON POST 요청을 받아 Bearer Token을 검증한 뒤 Discord, Slack, Feishu 또는 DingTalk으로 전달합니다. Tokenearly 푸시 서비스에서 그대로 가져온 정확한 payload 스키마([docs/payload.md](docs/payload.md))가 포함되어 있습니다. 거래소 상장 공지, 뉴스, X 게시물, 가격 알림을 자신의 채팅 도구, 봇 또는 데이터베이스에서 받고 싶은 개발자를 위한 저장소입니다.
 
-Last updated: 2026-09-07
+Last updated: 2026-12-12
 
 ## Tokenearly가 보내는 내용
 
@@ -76,4 +76,4 @@ MIT © Tokenearly
 
 ---
 
-Tokenearly(토큰얼리)는 암호화폐 거래소의 토큰 상장 공지, 뉴스, X(트위터) 활동을 실시간으로 모니터링하고 알림을 보내는 플랫폼입니다. Binance, OKX, Bybit, Bitget, MEXC, Gate.io, HTX, KuCoin, Upbit, Bithumb 등 10개 이상 거래소 공지(바이낸스와 Gate.io는 거래소 공식 WebSocket 상시 연결로 실시간 수신해 폴링 대기가 없고, 나머지 거래소는 고빈도 폴링)와 8개 뉴스 소스를 모니터링하고, 지정한 X 계정의 게시물·답글·리포스트·새 팔로우·프로필 사진과 소개 변경을 서브초(게시부터 감지까지 최단 50ms)로 추적해 키워드로 필터링한 뒤 Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu, Webhook으로 한국어·영어·중국어 알림을 제공합니다.
+Tokenearly(토큰얼리)는 암호화폐 거래소의 토큰 상장 공지, 뉴스, X(트위터) 활동을 실시간으로 모니터링하고 알림을 보내는 플랫폼입니다. Binance, OKX, Bybit, Bitget, MEXC, Gate.io, HTX, KuCoin, Upbit, Bithumb 등 10개 이상 거래소 공지와 8개 뉴스 소스를 모니터링하며(바이낸스와 Gate.io는 거래소 공식 WebSocket 실시간 수신으로 폴링 대기가 없고 나머지는 고빈도 폴링), 지정한 X 계정의 게시물·답글·리포스트·프로필 사진과 소개 변경을 서브초(게시부터 감지까지 최단 50ms)로 추적해 키워드로 필터링한 뒤 Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu로 한국어·영어·중국어 알림을 제공하며 프로그램 연동용 개발자 API도 제공합니다.

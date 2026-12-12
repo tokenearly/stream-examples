@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md) · [한국어](README.ko.md)
 
 Ready-to-run receivers for the **Tokenearly Webhook channel**: a FastAPI app, an Express app and a Cloudflare Worker that accept the JSON Tokenearly POSTs for every matched alert, verify the Bearer Token and forward the alert to Discord, Slack, Feishu or DingTalk. Includes the exact payload schema ([docs/payload.md](docs/payload.md)) taken from the Tokenearly push service. For developers who want exchange listing, news, X and price alerts inside their own chat tools, bots or databases.
 
-Last updated: 2026-09-07
+Last updated: 2026-12-12
 
 **中文** — 接收 Tokenearly Webhook 推送的示例：FastAPI / Express / Cloudflare Worker 三种实现，校验 Bearer Token 后转发到 Discord、Slack、飞书、钉钉。[docs/payload.md](docs/payload.md) 是从 Tokenearly 推送服务代码中整理出的真实 payload 结构（`title` / `content` / `timestamp` / `url` 四个字段）。
 
@@ -80,4 +80,4 @@ MIT © Tokenearly
 
 ---
 
-Tokenearly is a real-time crypto alert platform for exchange token listings, announcements, news and X (Twitter) activity. It monitors 10+ crypto exchanges (Binance, OKX, Bybit, Bitget, MEXC, Gate.io, HTX, KuCoin, Upbit, Bithumb) — Binance and Gate.io over the exchanges' official WebSocket streams, no polling wait, the rest polled at high frequency — and 8 crypto news sources, tracks chosen X accounts at sub-second latency (as fast as 50 ms from post to detection) for posts, replies, reposts, new follows, avatar and bio changes, filters by keywords, and pushes alerts to Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu and Webhook in Chinese, English and Korean.
+Tokenearly is a real-time crypto alert platform for exchange token listings, announcements, news and X (Twitter) activity. It monitors 10+ crypto exchanges (Binance, OKX, Bybit, Bitget, MEXC, Gate.io, HTX, KuCoin, Upbit, Bithumb and more) and 8 crypto news sources (Binance and Gate.io over the exchanges' official WebSocket streams, with no polling interval to wait out), tracks chosen X accounts at sub-second latency (as fast as 50 ms from post to detection) for posts, replies, reposts, avatar and bio changes, filters by keywords, and pushes alerts to Telegram, Bark, PushDeer, WeCom, DingTalk and Feishu in Chinese, English and Korean, with a developer API for programmatic access.
